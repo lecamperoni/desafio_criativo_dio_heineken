@@ -1,0 +1,5 @@
+Quero que a IA gere uma lista de estudos para um estudante de Front-end iniciante, com o objetivo de desenvolver habilidades práticas em HTML, CSS, JavaScript e React para conseguir uma vaga de estágio ou emprego na área.
+
+Considere o seguinte contexto: o estudante possui 1 hora por dia para estudar, já possui conhecimentos básicos de HTML, CSS e JavaScript e deseja aprender de forma prática. O conteúdo deve ter formato de cronograma semanal, organizado por dias da semana, incluindo teoria, exercícios e pequenos projetos para portfólio.
+
+Ao final de cada semana, inclua um desafio prático para consolidar os conhecimentos. Organize os estudos em uma sequência lógica de aprendizado, começando por HTML e CSS, avançando para JavaScript moderno (ES6+) e depois React. Evite conteúdos avançados de back-end, DevOps ou arquitetura de software.
