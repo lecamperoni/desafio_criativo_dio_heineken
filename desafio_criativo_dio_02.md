@@ -1,0 +1,3 @@
+Quero que a IA gere um plano de desenvolvimento para um sistema de controle de gastos pessoais, destinado a um estudante de Front-end, com o objetivo de praticar HTML, CSS, JavaScript e React através de um projeto real.
+
+Considere o seguinte contexto: o estudante possui conhecimentos básicos de HTML, CSS e JavaScript e deseja criar um projeto para portfólio. O conteúdo deve ter formato de etapas de desenvolvimento, organizadas por nível de dificuldade, incluindo funcionalidades, tecnologias utilizadas, desafios práticos e sugestões de melhorias. Evite conceitos avançados de back-end, infraestrutura e arquitetura complexa.
